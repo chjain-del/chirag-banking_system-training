@@ -10,7 +10,6 @@ from sqlalchemy import (
     text,
     func,
 )
-from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.database.base import Base
@@ -33,10 +32,9 @@ class User(Base):
     )
 
     # Primary Key
-    id: Mapped[uuid.UUID] = mapped_column(
-        UUID(as_uuid=True),
+    id: Mapped[int] = mapped_column(
         primary_key=True,
-        default=uuid.uuid4,
+        autoincrement=True,
     )
 
     # Personal Information
