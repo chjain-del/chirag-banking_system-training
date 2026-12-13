@@ -304,6 +304,10 @@
 from fastapi import FastAPI
 
 from app.modules.users.router import router as users_router
+from app.modules.auth.router import router as auth_router
+from app.modules.profiles.router import router as profiles_router
+
+
 
 
 app = FastAPI(
@@ -312,15 +316,25 @@ app = FastAPI(
     version="1.0.0"
 )
 
+@app.get("/")
+def welcome():
+    return {
+        "message": "Welcome to Banking System API"
+    }
 
 app.include_router(
     users_router,
     prefix="/api/v1"
 )
 
+app.include_router(
+    auth_router,
+    prefix="/api/v1/auth",
+    tags=["Authentication"]
+)
 
-@app.get("/")
-def welcome():
-    return {
-        "message": "Welcome to Banking System API"
-    }
+app.include_router(
+    profiles_router,
+    prefix="/api/v1"
+)
+
