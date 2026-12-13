@@ -10,7 +10,7 @@ from sqlalchemy import (
     text,
     func,
 )
-from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.database.base import Base
 
@@ -98,3 +98,10 @@ class User(Base):
         onupdate=func.now(),
         nullable=False,
     )
+
+    profile = relationship(
+        "Profile",
+        back_populates="user",
+        uselist=False,
+        cascade="all, delete-orphan"
+    )    

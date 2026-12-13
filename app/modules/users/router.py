@@ -1,9 +1,12 @@
 from fastapi import APIRouter, Depends, HTTPException, Path, status
 from sqlalchemy.orm import Session
 
+from app.core.permissions import require_roles
 from app.database.connection import get_db
+from app.modules.users.model import User
 from app.modules.users.schema import UserCreate, UserOut, UserPartialUpdate, UserStatusResponse, UserUpdate
 from app.modules.users import service
+from app.dependencies.auth import get_current_user
 
 
 router = APIRouter(
@@ -212,4 +215,21 @@ def delete_user(
         "message": "User deleted successfully",
         "user_id": user_id
     }
+
+
     
+@router.get("/me", response_model=UserOut)
+def get_my_profile(
+    current_user: User = Depends(get_current_user)
+):
+    return current_user
+
+
+@router.get("/admin-only")
+def admin_only(
+    current_user: User = Depends(require_roles("admin"))
+):
+    return {
+        "message": "Welcome Admin",
+        "user_id": current_user.id
+    }
