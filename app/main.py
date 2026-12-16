@@ -303,11 +303,18 @@
 
 from fastapi import FastAPI
 
+from fastapi import Depends
+from app.dependencies.api_key import verify_api_key,APIKeyChecker
+from app.core.config import settings
+
 from app.modules.users.router import router as users_router
 from app.modules.auth.router import router as auth_router
 from app.modules.profiles.router import router as profiles_router
+from app.modules.banks.router import router as banks_router
+from app.modules.branches.router import router as branches_router
+from app.modules.accounts.router import router as accounts_router
 
-
+api_key_checker = APIKeyChecker(settings.API_KEY)
 
 
 app = FastAPI(
@@ -322,19 +329,28 @@ def welcome():
         "message": "Welcome to Banking System API"
     }
 
-app.include_router(
-    users_router,
-    prefix="/api/v1"
-)
+@app.get("/api/v1/test-api-key")
+def test_api_key(
+    verified: bool = Depends(verify_api_key)
+):
+    return {
+        "message": "API Key verified successfully",
+        "verified": verified
+    }
 
-app.include_router(
-    auth_router,
-    prefix="/api/v1/auth",
-    tags=["Authentication"]
-)
+@app.get("/api/v1/test-class-api-key")
+def test_class_api_key(
+    verified: bool = Depends(api_key_checker)
+):
+    return {
+        "message": "Class-based API Key verified successfully",
+        "verified": verified
+    }
 
-app.include_router(
-    profiles_router,
-    prefix="/api/v1"
-)
 
+app.include_router(users_router,prefix="/api/v1")
+app.include_router(auth_router,prefix="/api/v1/auth",tags=["Authentication"])
+app.include_router(profiles_router,prefix="/api/v1")
+app.include_router(banks_router, prefix="/api/v1")
+app.include_router(branches_router, prefix="/api/v1")
+app.include_router(accounts_router, prefix="/api/v1")

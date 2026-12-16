@@ -5,6 +5,9 @@ load_dotenv()
 
 
 class Settings:
+
+    API_KEY = os.getenv("API_KEY")
+
     DB_HOST = os.getenv("DB_HOST", "localhost")
     DB_PORT = int(os.getenv("DB_PORT", "5432"))
     DB_NAME = os.getenv("DB_NAME", "banking_db")
@@ -26,6 +29,9 @@ class Settings:
     SMTP_PORT = int(os.getenv("SMTP_PORT", 465))
     SMTP_EMAIL = os.getenv("SMTP_EMAIL")
     SMTP_PASSWORD = os.getenv("SMTP_PASSWORD")
+
+
+    
 
 
 settings = Settings()

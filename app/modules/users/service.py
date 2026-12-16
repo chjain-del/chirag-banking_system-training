@@ -3,7 +3,7 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.modules.users.model import User
-from app.modules.users.schema import UserCreate, UserPartialUpdate, UserUpdate
+from app.modules.users.schema import StaffCreate, UserCreate, UserPartialUpdate, UserUpdate
 from app.core.security import hash_password
 
 
@@ -75,13 +75,13 @@ def register_user(
     return new_user
 
 
-# get all user
+# get all user with pagination 
 def get_all_users(
-    db: Session
+    db: Session, skip: int = 0, limit: int = 10
 ) -> list[User]:
 
     # 1. Prepare SELECT query
-    query = select(User).order_by(User.id)
+    query = select(User).order_by(User.id).offset(skip).limit(limit)
 
     # 2. Execute query and fetch all users
     users = db.scalars(query).all()
@@ -339,3 +339,57 @@ def delete_user(db: Session, user_id: int) -> User | None:
         raise
 
     return user
+
+def create_staff_user(
+    db: Session,
+    user_data: StaffCreate
+) -> User:
+
+    email = str(user_data.email).lower()
+
+    # Check duplicate email or phone
+    existing_user = db.scalar(
+        select(User).where(
+            or_(
+                User.email == email,
+                User.phone == user_data.phone
+            )
+        )
+    )
+
+    if existing_user:
+        if existing_user.email == email:
+            raise UserAlreadyExistsError(
+                "Email is already registered"
+            )
+
+        raise UserAlreadyExistsError(
+            "Phone number is already registered"
+        )
+
+    # Hash password
+    hashed_password = hash_password(user_data.password)
+
+    # Create Admin or Employee
+    new_user = User(
+        full_name=user_data.full_name,
+        email=email,
+        phone=user_data.phone,
+        hashed_password=hashed_password,
+        role=user_data.role,
+    )
+
+    db.add(new_user)
+
+    try:
+        db.commit()
+
+    except IntegrityError:
+        db.rollback()
+        raise UserAlreadyExistsError(
+            "Email or phone number is already registered"
+        )
+
+    db.refresh(new_user)
+
+    return new_user
