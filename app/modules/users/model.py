@@ -104,4 +104,5 @@ class User(Base):
         back_populates="user",
         uselist=False,
         cascade="all, delete-orphan"
-    )    
+    )  
+    accounts = relationship("Account", back_populates="user")  

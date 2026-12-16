@@ -4,9 +4,10 @@ from sqlalchemy.orm import Session
 from app.core.permissions import require_roles
 from app.database.connection import get_db
 from app.modules.users.model import User
-from app.modules.users.schema import UserCreate, UserOut, UserPartialUpdate, UserStatusResponse, UserUpdate
+from app.modules.users.schema import StaffCreate, UserCreate, UserOut, UserPartialUpdate, UserStatusResponse, UserUpdate
 from app.modules.users import service
 from app.dependencies.auth import get_current_user
+from app.dependencies.pagination import pagination
 
 
 router = APIRouter(
@@ -41,19 +42,22 @@ def register_user(
             detail=str(exc)
         )
 
-
+# Get all users with pagination
 @router.get("/", response_model=list[UserOut])
 def get_all_users(
-    db: Session = Depends(get_db)
+    page: dict = Depends(pagination),
+    db: Session = Depends(get_db),
+    current_user=Depends(require_roles("admin"))
 ):
-    users = service.get_all_users(db)
+    users = service.get_all_users(db, skip=page["skip"], limit=page["limit"])
     return users
 
 
 @router.get("/{user_id:int}", response_model=UserOut)
 def get_user_by_id(
     user_id: int = Path(gt=0),
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user=Depends(get_current_user)
 ):
     user = service.get_user_by_id(db, user_id)
 
@@ -62,6 +66,11 @@ def get_user_by_id(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="User not found"
         )
+    if current_user.role != "admin" and current_user.id != user_id:
+        raise HTTPException(
+            status_code=403,
+            detail="You can only access your own profile"
+        )
 
     return user
 
@@ -69,7 +78,8 @@ def get_user_by_id(
 def update_user(
     user_id: int,
     user_data: UserUpdate,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user=Depends(require_roles("admin"))
 ):
     try:
         user = service.update_user(
@@ -97,7 +107,8 @@ def update_user(
 def partial_update_user(
     user_id: int,
     user_data: UserPartialUpdate,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user=Depends(require_roles("admin"))
 ):
     try:
         user = service.partial_update_user(
@@ -128,7 +139,9 @@ def partial_update_user(
 )
 def deactivate_user(
     user_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user=Depends(require_roles("admin"))
+
 ):
 
     user = service.deactivate_user(
@@ -154,7 +167,9 @@ def deactivate_user(
 )
 def activate_user(
     user_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user=Depends(require_roles("admin"))
+
 ):
 
     user = service.activate_user(
@@ -179,7 +194,8 @@ def activate_user(
     response_model=list[UserOut]
 )
 def get_active_users(
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user=Depends(require_roles("admin"))
 ):
 
     users = service.get_active_users(db)
@@ -190,7 +206,8 @@ def get_active_users(
 
 @router.get("/deactivated", response_model=list[UserOut])
 def get_deactivated_users(
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user=Depends(require_roles("admin"))
 ):
     users = service.get_deactivated_users(db)
 
@@ -201,7 +218,8 @@ def get_deactivated_users(
 @router.delete("/{user_id:int}")
 def delete_user(
     user_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user=Depends(require_roles("admin"))
 ):
     user = service.delete_user(db, user_id)
 
@@ -233,3 +251,25 @@ def admin_only(
         "message": "Welcome Admin",
         "user_id": current_user.id
     }
+
+@router.post(
+    "/staff",
+    response_model=UserOut,
+    status_code=status.HTTP_201_CREATED
+)
+def create_staff_user(
+    user_data: StaffCreate,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(require_roles("admin"))
+):
+    try:
+        return service.create_staff_user(
+            db=db,
+            user_data=user_data
+        )
+
+    except service.UserAlreadyExistsError as exc:
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail=str(exc)
+        )

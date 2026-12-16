@@ -1,6 +1,7 @@
 from datetime import datetime
 
 from pydantic import BaseModel, ConfigDict, EmailStr, Field, field_validator
+from typing import Literal
 
 
 class UserCreate(BaseModel):
@@ -106,3 +107,25 @@ class UserPartialUpdate(BaseModel):
 class UserStatusResponse(BaseModel):
     message: str
     user: UserOut
+
+
+class StaffCreate(BaseModel):
+    full_name: str = Field(min_length=2, max_length=100)
+    email: EmailStr
+    phone: str = Field(
+        min_length=10,
+        max_length=15,
+        pattern=r"^\+?[0-9]{10,15}$"
+    )
+    password: str = Field(min_length=8, max_length=128)
+    role: Literal["admin", "employee"]
+
+    @field_validator("full_name")
+    @classmethod
+    def validate_full_name(cls, value: str) -> str:
+        value = value.strip()
+
+        if len(value) < 2:
+            raise ValueError("Full name must contain at least 2 characters")
+
+        return value
