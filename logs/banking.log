@@ -1,0 +1,6 @@
+2026-12-18 16:05:00,788 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.1799 seconds
+2026-12-18 16:05:13,554 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0852 seconds
+2026-12-18 16:05:21,799 - INFO - app.modules.accounts.service - Account approved successfully: 2
+2026-12-18 16:05:21,802 - INFO - app.modules.accounts.router - Account approval email scheduled: 2
+2026-12-18 16:05:21,803 - INFO - banking_system - PATCH /api/v1/accounts/2/approve | Status: 200 | Time: 0.0562 seconds
+2026-12-18 16:05:24,835 - INFO - app.core.email - Account approval email sent successfully

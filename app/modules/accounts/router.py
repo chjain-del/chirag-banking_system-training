@@ -1,7 +1,8 @@
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
+from app.core.email import send_account_approved_email
 from app.database.connection import get_db
 from app.dependencies.auth import get_current_user
 from app.core.permissions import require_roles
@@ -9,6 +10,10 @@ from app.core.permissions import require_roles
 from app.modules.accounts.schema import AccountBalanceOut, AccountCreate, AccountOut
 from app.modules.accounts import service
 from app.dependencies.pagination import pagination
+
+from app.utils.logger import get_logger
+
+logger = get_logger(__name__)
 
 
 router = APIRouter(
@@ -108,13 +113,34 @@ def get_account(
     "/{account_id}/approve",
     response_model=AccountOut
 )
+
+@router.patch("/{account_id}/approve")
 def approve_account(
     account_id: int,
+    background_tasks: BackgroundTasks,
     db: Session = Depends(get_db),
     current_user=Depends(require_roles("admin"))
 ):
     try:
-        return service.approve_account(db, account_id)
+        # Step 1: Approve account in database
+        account = service.approve_account(db, account_id)
+
+        # Step 2: Schedule customer email
+        background_tasks.add_task(
+            send_account_approved_email,
+            account.user.email,
+            account.account_number
+        )
+        logger.info(
+            "Account approval email scheduled: %s",
+            account.id
+        )
+
+        # Step 3: Return API response
+        return {
+            "message": "Account approved successfully",
+            "account": account
+        }
 
     except LookupError as error:
         raise HTTPException(
@@ -127,6 +153,7 @@ def approve_account(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail=str(error)
         )
+
 
 
 # 6. Admin rejects account
