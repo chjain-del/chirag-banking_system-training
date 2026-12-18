@@ -301,11 +301,20 @@
 
 
 
+import asyncio
+import time
+import logging
+
+from app.middleware.logging import logging_middleware
+from app.utils.logger import get_logger
+
 from fastapi import FastAPI
 
 from fastapi import Depends
 from app.dependencies.api_key import verify_api_key,APIKeyChecker
 from app.core.config import settings
+
+from fastapi.middleware.cors import CORSMiddleware
 
 from app.modules.users.router import router as users_router
 from app.modules.auth.router import router as auth_router
@@ -321,6 +330,18 @@ app = FastAPI(
     title="Banking System API",
     description="A Banking System API built with FastAPI and PostgreSQL",
     version="1.0.0"
+)
+app.middleware("http")(logging_middleware)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:3000",
+        "http://localhost:5173",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 @app.get("/")
@@ -347,6 +368,16 @@ def test_class_api_key(
         "verified": verified
     }
 
+@app.get("/sync-test")
+def sync_test():
+    time.sleep(3)
+    return {"message": "Sync completed"}
+
+
+@app.get("/async-test")
+async def async_test():
+    await asyncio.sleep(3)
+    return {"message": "Async completed"}
 
 app.include_router(users_router,prefix="/api/v1")
 app.include_router(auth_router,prefix="/api/v1/auth",tags=["Authentication"])

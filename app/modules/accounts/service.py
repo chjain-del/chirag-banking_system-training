@@ -11,6 +11,10 @@ from app.modules.banks.model import Bank
 from app.modules.branches.model import Branch
 from app.modules.users.model import User
 
+from app.utils.logger import get_logger
+
+logger = get_logger(__name__)
+
 
 def generate_account_number(db: Session) -> str:
     """Generate a unique 16-digit account number."""
@@ -97,17 +101,35 @@ def approve_account(db: Session, account_id: int):
     account = get_account_by_id(db, account_id)
 
     if not account:
+        logger.warning("Account not found: %s", account_id)
         raise LookupError("Account not found")
 
     if account.status != "pending":
+        logger.warning(
+            "Account is not pending: %s",
+            account_id
+        )
         raise ValueError("Only pending accounts can be approved")
 
-    account.status = "active"
+    try:
+        account.status = "active"
 
-    db.commit()
-    db.refresh(account)
+        db.commit()
+        db.refresh(account)
+        logger.info(
+            "Account approved successfully: %s",
+            account.id
+        )
 
-    return account
+        return account
+
+    except Exception:
+        db.rollback()
+        logger.exception(
+            "Account approval failed: %s",
+            account_id
+        )
+        raise
 
 
 def reject_account(db: Session, account_id: int):
