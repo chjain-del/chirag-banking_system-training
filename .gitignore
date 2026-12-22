@@ -22,4 +22,6 @@ __pycache__/
 alembic.ini
 alembic/
 
-
+# Logs
+logs/
+*.log
