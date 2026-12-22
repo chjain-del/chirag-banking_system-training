@@ -4,3 +4,301 @@
 2026-12-18 16:05:21,802 - INFO - app.modules.accounts.router - Account approval email scheduled: 2
 2026-12-18 16:05:21,803 - INFO - banking_system - PATCH /api/v1/accounts/2/approve | Status: 200 | Time: 0.0562 seconds
 2026-12-18 16:05:24,835 - INFO - app.core.email - Account approval email sent successfully
+2026-12-21 11:07:18,590 - INFO - banking_system - GET /docs | Status: 200 | Time: 0.0004 seconds
+2026-12-21 11:07:18,768 - INFO - banking_system - GET /openapi.json | Status: 200 | Time: 0.0946 seconds
+2026-12-21 11:36:27,867 - INFO - banking_system - GET /docs | Status: 200 | Time: 0.0004 seconds
+2026-12-21 11:36:28,005 - INFO - banking_system - GET /openapi.json | Status: 200 | Time: 0.0814 seconds
+2026-12-22 11:28:22,501 - INFO - banking_system - GET / | Status: 200 | Time: 0.0010 seconds
+2026-12-22 11:28:22,501 - INFO - httpx - HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-22 11:52:27,410 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0852 seconds
+2026-12-22 11:52:27,411 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 11:52:27,467 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0521 seconds
+2026-12-22 11:52:27,468 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 11:52:27,471 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0014 seconds
+2026-12-22 11:52:27,471 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 11:54:21,154 - INFO - banking_system - GET / | Status: 200 | Time: 0.0024 seconds
+2026-12-22 11:54:21,155 - INFO - httpx - HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-22 11:54:21,244 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0791 seconds
+2026-12-22 11:54:21,244 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 11:54:21,302 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0537 seconds
+2026-12-22 11:54:21,302 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 11:54:21,305 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0014 seconds
+2026-12-22 11:54:21,305 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 12:04:43,135 - INFO - banking_system - GET / | Status: 200 | Time: 0.0010 seconds
+2026-12-22 12:04:43,136 - INFO - httpx - HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-22 12:04:43,221 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0792 seconds
+2026-12-22 12:04:43,222 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:04:43,283 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0567 seconds
+2026-12-22 12:04:43,283 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:04:43,286 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0013 seconds
+2026-12-22 12:04:43,286 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 12:14:12,534 - INFO - banking_system - GET / | Status: 200 | Time: 0.0011 seconds
+2026-12-22 12:14:12,535 - INFO - httpx - HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-22 12:14:12,623 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0840 seconds
+2026-12-22 12:14:12,623 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:14:12,688 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0593 seconds
+2026-12-22 12:14:12,688 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:14:12,691 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0014 seconds
+2026-12-22 12:14:12,691 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 12:20:21,291 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0716 seconds
+2026-12-22 12:20:21,292 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:20:21,351 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0540 seconds
+2026-12-22 12:20:21,352 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:20:21,355 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0013 seconds
+2026-12-22 12:20:21,355 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 12:23:47,799 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0752 seconds
+2026-12-22 12:23:47,800 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:23:47,865 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0530 seconds
+2026-12-22 12:23:47,865 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:23:47,868 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0013 seconds
+2026-12-22 12:23:47,868 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 12:27:31,113 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0226 seconds
+2026-12-22 12:27:31,114 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 12:27:31,144 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0024 seconds
+2026-12-22 12:27:31,144 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 12:29:34,871 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0739 seconds
+2026-12-22 12:29:34,872 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:29:34,932 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0543 seconds
+2026-12-22 12:29:34,932 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:29:34,935 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0015 seconds
+2026-12-22 12:29:34,935 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 12:32:45,335 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0745 seconds
+2026-12-22 12:32:45,335 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:32:45,391 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0504 seconds
+2026-12-22 12:32:45,391 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 12:32:45,394 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0013 seconds
+2026-12-22 12:32:45,394 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 16:17:40,006 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.1131 seconds
+2026-12-22 16:17:40,008 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 16:17:40,167 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0656 seconds
+2026-12-22 16:17:40,167 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 16:18:02,777 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0656 seconds
+2026-12-22 16:18:02,778 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 16:18:02,886 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0515 seconds
+2026-12-22 16:18:02,886 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 16:21:20,188 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0670 seconds
+2026-12-22 16:21:20,188 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 16:21:20,299 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0527 seconds
+2026-12-22 16:21:20,300 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 16:28:23,826 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0656 seconds
+2026-12-22 16:28:23,827 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 16:28:23,938 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0530 seconds
+2026-12-22 16:28:23,938 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 16:30:57,605 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0665 seconds
+2026-12-22 16:30:57,606 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 16:30:57,718 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0533 seconds
+2026-12-22 16:30:57,718 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 16:30:57,829 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0529 seconds
+2026-12-22 16:30:57,830 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 16:31:53,662 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0683 seconds
+2026-12-22 16:31:53,662 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 16:31:53,770 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0501 seconds
+2026-12-22 16:31:53,770 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 16:31:53,877 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0504 seconds
+2026-12-22 16:31:53,878 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 17:28:11,755 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.1090 seconds
+2026-12-22 17:28:11,755 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 17:28:11,814 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0017 seconds
+2026-12-22 17:28:11,814 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 17:28:11,873 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0021 seconds
+2026-12-22 17:28:11,874 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 17:28:11,886 - INFO - banking_system - POST /api/v1/users/register | Status: 422 | Time: 0.0077 seconds
+2026-12-22 17:28:11,886 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 422 Unprocessable Entity"
+2026-12-22 17:28:11,948 - INFO - banking_system - GET /api/v1/users/ | Status: 200 | Time: 0.0032 seconds
+2026-12-22 17:28:11,948 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/ "HTTP/1.1 200 OK"
+2026-12-22 17:28:12,006 - INFO - banking_system - GET /api/v1/users/5 | Status: 200 | Time: 0.0015 seconds
+2026-12-22 17:28:12,006 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/5 "HTTP/1.1 200 OK"
+2026-12-22 17:28:12,065 - INFO - banking_system - GET /api/v1/users/999999 | Status: 404 | Time: 0.0020 seconds
+2026-12-22 17:28:12,066 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 17:28:12,177 - INFO - banking_system - GET /api/v1/users/8 | Status: 403 | Time: 0.0014 seconds
+2026-12-22 17:28:12,177 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/8 "HTTP/1.1 403 Forbidden"
+2026-12-22 17:28:12,287 - INFO - banking_system - PUT /api/v1/users/10 | Status: 200 | Time: 0.0052 seconds
+2026-12-22 17:28:12,287 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/10 "HTTP/1.1 200 OK"
+2026-12-22 17:28:12,397 - INFO - banking_system - PUT /api/v1/users/12 | Status: 409 | Time: 0.0024 seconds
+2026-12-22 17:28:12,398 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/12 "HTTP/1.1 409 Conflict"
+2026-12-22 17:28:12,459 - INFO - banking_system - PUT /api/v1/users/999999 | Status: 404 | Time: 0.0021 seconds
+2026-12-22 17:28:12,460 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 17:28:12,568 - INFO - banking_system - PATCH /api/v1/users/15 | Status: 200 | Time: 0.0034 seconds
+2026-12-22 17:28:12,568 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/15 "HTTP/1.1 200 OK"
+2026-12-22 17:28:12,678 - INFO - banking_system - PATCH /api/v1/users/17 | Status: 409 | Time: 0.0029 seconds
+2026-12-22 17:28:12,678 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/17 "HTTP/1.1 409 Conflict"
+2026-12-22 17:28:12,738 - INFO - banking_system - PATCH /api/v1/users/999999 | Status: 404 | Time: 0.0021 seconds
+2026-12-22 17:28:12,739 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 17:28:12,846 - INFO - banking_system - PATCH /api/v1/users/20/deactivate | Status: 200 | Time: 0.0029 seconds
+2026-12-22 17:28:12,846 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/20/deactivate "HTTP/1.1 200 OK"
+2026-12-22 17:28:12,956 - INFO - banking_system - PATCH /api/v1/users/22/activate | Status: 200 | Time: 0.0024 seconds
+2026-12-22 17:28:12,956 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/22/activate "HTTP/1.1 200 OK"
+2026-12-22 17:28:13,015 - INFO - banking_system - GET /api/v1/users/active | Status: 200 | Time: 0.0027 seconds
+2026-12-22 17:28:13,015 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/active "HTTP/1.1 200 OK"
+2026-12-22 17:28:13,137 - INFO - banking_system - GET /api/v1/users/deactivated | Status: 200 | Time: 0.0039 seconds
+2026-12-22 17:28:13,138 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/deactivated "HTTP/1.1 200 OK"
+2026-12-22 17:28:13,250 - INFO - banking_system - DELETE /api/v1/users/27 | Status: 200 | Time: 0.0054 seconds
+2026-12-22 17:28:13,251 - INFO - httpx - HTTP Request: DELETE http://testserver/api/v1/users/27 "HTTP/1.1 200 OK"
+2026-12-22 17:28:13,310 - INFO - banking_system - DELETE /api/v1/users/999999 | Status: 404 | Time: 0.0024 seconds
+2026-12-22 17:28:13,310 - INFO - httpx - HTTP Request: DELETE http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 17:28:13,372 - INFO - banking_system - GET /api/v1/users/me | Status: 200 | Time: 0.0012 seconds
+2026-12-22 17:28:13,372 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/me "HTTP/1.1 200 OK"
+2026-12-22 17:28:13,431 - INFO - banking_system - GET /api/v1/users/admin-only | Status: 200 | Time: 0.0012 seconds
+2026-12-22 17:28:13,431 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/admin-only "HTTP/1.1 200 OK"
+2026-12-22 17:28:13,488 - INFO - banking_system - GET /api/v1/users/admin-only | Status: 403 | Time: 0.0011 seconds
+2026-12-22 17:28:13,488 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/admin-only "HTTP/1.1 403 Forbidden"
+2026-12-22 17:28:13,596 - INFO - banking_system - POST /api/v1/users/staff | Status: 201 | Time: 0.0532 seconds
+2026-12-22 17:28:13,597 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 201 Created"
+2026-12-22 17:28:13,704 - INFO - banking_system - POST /api/v1/users/staff | Status: 409 | Time: 0.0025 seconds
+2026-12-22 17:28:13,705 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 409 Conflict"
+2026-12-22 17:28:13,760 - INFO - banking_system - POST /api/v1/users/staff | Status: 403 | Time: 0.0014 seconds
+2026-12-22 17:28:13,760 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 403 Forbidden"
+2026-12-22 17:44:55,625 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0658 seconds
+2026-12-22 17:44:55,625 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 17:44:55,757 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0621 seconds
+2026-12-22 17:44:55,757 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 17:44:55,893 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0705 seconds
+2026-12-22 17:44:55,893 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 17:44:55,899 - INFO - banking_system - GET / | Status: 200 | Time: 0.0013 seconds
+2026-12-22 17:44:55,899 - INFO - httpx - HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-22 17:44:55,961 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0570 seconds
+2026-12-22 17:44:55,961 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 17:44:56,017 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0017 seconds
+2026-12-22 17:44:56,018 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 17:44:56,076 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0024 seconds
+2026-12-22 17:44:56,077 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 17:44:56,082 - INFO - banking_system - POST /api/v1/users/register | Status: 422 | Time: 0.0016 seconds
+2026-12-22 17:44:56,083 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 422 Unprocessable Entity"
+2026-12-22 17:44:56,142 - INFO - banking_system - GET /api/v1/users/ | Status: 200 | Time: 0.0034 seconds
+2026-12-22 17:44:56,143 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/ "HTTP/1.1 200 OK"
+2026-12-22 17:44:56,202 - INFO - banking_system - GET /api/v1/users/8 | Status: 200 | Time: 0.0014 seconds
+2026-12-22 17:44:56,202 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/8 "HTTP/1.1 200 OK"
+2026-12-22 17:44:56,260 - INFO - banking_system - GET /api/v1/users/999999 | Status: 404 | Time: 0.0021 seconds
+2026-12-22 17:44:56,261 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 17:44:56,368 - INFO - banking_system - GET /api/v1/users/11 | Status: 403 | Time: 0.0011 seconds
+2026-12-22 17:44:56,369 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/11 "HTTP/1.1 403 Forbidden"
+2026-12-22 17:44:56,481 - INFO - banking_system - PUT /api/v1/users/13 | Status: 200 | Time: 0.0045 seconds
+2026-12-22 17:44:56,481 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/13 "HTTP/1.1 200 OK"
+2026-12-22 17:44:56,590 - INFO - banking_system - PUT /api/v1/users/15 | Status: 409 | Time: 0.0026 seconds
+2026-12-22 17:44:56,591 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/15 "HTTP/1.1 409 Conflict"
+2026-12-22 17:44:56,651 - INFO - banking_system - PUT /api/v1/users/999999 | Status: 404 | Time: 0.0023 seconds
+2026-12-22 17:44:56,652 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 17:44:56,760 - INFO - banking_system - PATCH /api/v1/users/18 | Status: 200 | Time: 0.0031 seconds
+2026-12-22 17:44:56,761 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/18 "HTTP/1.1 200 OK"
+2026-12-22 17:44:56,866 - INFO - banking_system - PATCH /api/v1/users/20 | Status: 409 | Time: 0.0028 seconds
+2026-12-22 17:44:56,866 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/20 "HTTP/1.1 409 Conflict"
+2026-12-22 17:44:56,924 - INFO - banking_system - PATCH /api/v1/users/999999 | Status: 404 | Time: 0.0021 seconds
+2026-12-22 17:44:56,924 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 17:44:57,030 - INFO - banking_system - PATCH /api/v1/users/23/deactivate | Status: 200 | Time: 0.0031 seconds
+2026-12-22 17:44:57,030 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/23/deactivate "HTTP/1.1 200 OK"
+2026-12-22 17:44:57,147 - INFO - banking_system - PATCH /api/v1/users/25/activate | Status: 200 | Time: 0.0025 seconds
+2026-12-22 17:44:57,147 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/25/activate "HTTP/1.1 200 OK"
+2026-12-22 17:44:57,208 - INFO - banking_system - GET /api/v1/users/active | Status: 200 | Time: 0.0028 seconds
+2026-12-22 17:44:57,208 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/active "HTTP/1.1 200 OK"
+2026-12-22 17:44:57,316 - INFO - banking_system - GET /api/v1/users/deactivated | Status: 200 | Time: 0.0031 seconds
+2026-12-22 17:44:57,316 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/deactivated "HTTP/1.1 200 OK"
+2026-12-22 17:44:57,428 - INFO - banking_system - DELETE /api/v1/users/30 | Status: 200 | Time: 0.0057 seconds
+2026-12-22 17:44:57,429 - INFO - httpx - HTTP Request: DELETE http://testserver/api/v1/users/30 "HTTP/1.1 200 OK"
+2026-12-22 17:44:57,487 - INFO - banking_system - DELETE /api/v1/users/999999 | Status: 404 | Time: 0.0020 seconds
+2026-12-22 17:44:57,488 - INFO - httpx - HTTP Request: DELETE http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 17:44:57,544 - INFO - banking_system - GET /api/v1/users/me | Status: 200 | Time: 0.0011 seconds
+2026-12-22 17:44:57,545 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/me "HTTP/1.1 200 OK"
+2026-12-22 17:44:57,601 - INFO - banking_system - GET /api/v1/users/admin-only | Status: 200 | Time: 0.0012 seconds
+2026-12-22 17:44:57,601 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/admin-only "HTTP/1.1 200 OK"
+2026-12-22 17:44:57,659 - INFO - banking_system - GET /api/v1/users/admin-only | Status: 403 | Time: 0.0011 seconds
+2026-12-22 17:44:57,660 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/admin-only "HTTP/1.1 403 Forbidden"
+2026-12-22 17:44:57,768 - INFO - banking_system - POST /api/v1/users/staff | Status: 201 | Time: 0.0505 seconds
+2026-12-22 17:44:57,768 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 201 Created"
+2026-12-22 17:44:57,875 - INFO - banking_system - POST /api/v1/users/staff | Status: 409 | Time: 0.0023 seconds
+2026-12-22 17:44:57,875 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 409 Conflict"
+2026-12-22 17:44:57,933 - INFO - banking_system - POST /api/v1/users/staff | Status: 403 | Time: 0.0019 seconds
+2026-12-22 17:44:57,934 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 403 Forbidden"
+2026-12-22 18:02:18,262 - INFO - banking_system - POST /api/v1/auth/login | Status: 200 | Time: 0.0702 seconds
+2026-12-22 18:02:18,262 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-12-22 18:02:18,377 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0545 seconds
+2026-12-22 18:02:18,378 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 18:02:18,493 - INFO - banking_system - POST /api/v1/auth/login | Status: 401 | Time: 0.0546 seconds
+2026-12-22 18:02:18,494 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 401 Unauthorized"
+2026-12-22 18:02:18,500 - INFO - banking_system - POST /api/v1/auth/logout | Status: 200 | Time: 0.0014 seconds
+2026-12-22 18:02:18,500 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/logout "HTTP/1.1 200 OK"
+2026-12-22 18:02:18,505 - INFO - banking_system - POST /api/v1/auth/logout | Status: 401 | Time: 0.0010 seconds
+2026-12-22 18:02:18,506 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/logout "HTTP/1.1 401 Unauthorized"
+2026-12-22 18:02:18,510 - INFO - banking_system - POST /api/v1/auth/logout | Status: 401 | Time: 0.0007 seconds
+2026-12-22 18:02:18,510 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/logout "HTTP/1.1 401 Unauthorized"
+2026-12-22 18:02:18,514 - INFO - banking_system - POST /api/v1/auth/refresh | Status: 200 | Time: 0.0011 seconds
+2026-12-22 18:02:18,514 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/refresh "HTTP/1.1 200 OK"
+2026-12-22 18:02:18,520 - INFO - banking_system - POST /api/v1/auth/refresh | Status: 401 | Time: 0.0019 seconds
+2026-12-22 18:02:18,521 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/refresh "HTTP/1.1 401 Unauthorized"
+2026-12-22 18:02:18,527 - INFO - banking_system - POST /api/v1/auth/forgot-password | Status: 200 | Time: 0.0018 seconds
+2026-12-22 18:02:18,528 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/forgot-password "HTTP/1.1 200 OK"
+2026-12-22 18:02:18,536 - INFO - banking_system - POST /api/v1/auth/forgot-password | Status: 422 | Time: 0.0020 seconds
+2026-12-22 18:02:18,536 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/forgot-password "HTTP/1.1 422 Unprocessable Entity"
+2026-12-22 18:02:18,546 - INFO - banking_system - POST /api/v1/auth/verify-otp | Status: 200 | Time: 0.0022 seconds
+2026-12-22 18:02:18,546 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/verify-otp "HTTP/1.1 200 OK"
+2026-12-22 18:02:18,554 - INFO - banking_system - POST /api/v1/auth/verify-otp | Status: 400 | Time: 0.0017 seconds
+2026-12-22 18:02:18,555 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/verify-otp "HTTP/1.1 400 Bad Request"
+2026-12-22 18:02:18,562 - INFO - banking_system - POST /api/v1/auth/verify-otp | Status: 422 | Time: 0.0011 seconds
+2026-12-22 18:02:18,562 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/verify-otp "HTTP/1.1 422 Unprocessable Entity"
+2026-12-22 18:02:18,569 - INFO - banking_system - POST /api/v1/auth/reset-password | Status: 200 | Time: 0.0015 seconds
+2026-12-22 18:02:18,569 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/reset-password "HTTP/1.1 200 OK"
+2026-12-22 18:02:18,575 - INFO - banking_system - POST /api/v1/auth/reset-password | Status: 400 | Time: 0.0015 seconds
+2026-12-22 18:02:18,576 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/reset-password "HTTP/1.1 400 Bad Request"
+2026-12-22 18:02:18,581 - INFO - banking_system - POST /api/v1/auth/reset-password | Status: 422 | Time: 0.0010 seconds
+2026-12-22 18:02:18,581 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/reset-password "HTTP/1.1 422 Unprocessable Entity"
+2026-12-22 18:02:18,751 - INFO - banking_system - POST /api/v1/auth/change-password | Status: 200 | Time: 0.1081 seconds
+2026-12-22 18:02:18,751 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/change-password "HTTP/1.1 200 OK"
+2026-12-22 18:02:18,914 - INFO - banking_system - POST /api/v1/auth/change-password | Status: 400 | Time: 0.0511 seconds
+2026-12-22 18:02:18,914 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/change-password "HTTP/1.1 400 Bad Request"
+2026-12-22 18:02:18,974 - INFO - banking_system - POST /api/v1/auth/change-password | Status: 422 | Time: 0.0013 seconds
+2026-12-22 18:02:18,974 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/change-password "HTTP/1.1 422 Unprocessable Entity"
+2026-12-22 18:02:19,033 - INFO - banking_system - POST /api/v1/auth/change-password | Status: 422 | Time: 0.0016 seconds
+2026-12-22 18:02:19,034 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/auth/change-password "HTTP/1.1 422 Unprocessable Entity"
+2026-12-22 18:02:19,039 - INFO - banking_system - GET / | Status: 200 | Time: 0.0012 seconds
+2026-12-22 18:02:19,040 - INFO - httpx - HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-22 18:02:19,107 - INFO - banking_system - POST /api/v1/users/register | Status: 201 | Time: 0.0630 seconds
+2026-12-22 18:02:19,107 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 201 Created"
+2026-12-22 18:02:19,171 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0020 seconds
+2026-12-22 18:02:19,172 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 18:02:19,233 - INFO - banking_system - POST /api/v1/users/register | Status: 409 | Time: 0.0018 seconds
+2026-12-22 18:02:19,233 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 409 Conflict"
+2026-12-22 18:02:19,239 - INFO - banking_system - POST /api/v1/users/register | Status: 422 | Time: 0.0019 seconds
+2026-12-22 18:02:19,239 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/register "HTTP/1.1 422 Unprocessable Entity"
+2026-12-22 18:02:19,302 - INFO - banking_system - GET /api/v1/users/ | Status: 200 | Time: 0.0032 seconds
+2026-12-22 18:02:19,303 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/ "HTTP/1.1 200 OK"
+2026-12-22 18:02:19,361 - INFO - banking_system - GET /api/v1/users/12 | Status: 200 | Time: 0.0017 seconds
+2026-12-22 18:02:19,362 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/12 "HTTP/1.1 200 OK"
+2026-12-22 18:02:19,421 - INFO - banking_system - GET /api/v1/users/999999 | Status: 404 | Time: 0.0024 seconds
+2026-12-22 18:02:19,422 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 18:02:19,531 - INFO - banking_system - GET /api/v1/users/15 | Status: 403 | Time: 0.0012 seconds
+2026-12-22 18:02:19,532 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/15 "HTTP/1.1 403 Forbidden"
+2026-12-22 18:02:19,647 - INFO - banking_system - PUT /api/v1/users/17 | Status: 200 | Time: 0.0043 seconds
+2026-12-22 18:02:19,647 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/17 "HTTP/1.1 200 OK"
+2026-12-22 18:02:19,760 - INFO - banking_system - PUT /api/v1/users/19 | Status: 409 | Time: 0.0032 seconds
+2026-12-22 18:02:19,760 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/19 "HTTP/1.1 409 Conflict"
+2026-12-22 18:02:19,823 - INFO - banking_system - PUT /api/v1/users/999999 | Status: 404 | Time: 0.0030 seconds
+2026-12-22 18:02:19,823 - INFO - httpx - HTTP Request: PUT http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 18:02:19,932 - INFO - banking_system - PATCH /api/v1/users/22 | Status: 200 | Time: 0.0035 seconds
+2026-12-22 18:02:19,933 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/22 "HTTP/1.1 200 OK"
+2026-12-22 18:02:20,043 - INFO - banking_system - PATCH /api/v1/users/24 | Status: 409 | Time: 0.0030 seconds
+2026-12-22 18:02:20,043 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/24 "HTTP/1.1 409 Conflict"
+2026-12-22 18:02:20,105 - INFO - banking_system - PATCH /api/v1/users/999999 | Status: 404 | Time: 0.0022 seconds
+2026-12-22 18:02:20,105 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 18:02:20,216 - INFO - banking_system - PATCH /api/v1/users/27/deactivate | Status: 200 | Time: 0.0027 seconds
+2026-12-22 18:02:20,217 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/27/deactivate "HTTP/1.1 200 OK"
+2026-12-22 18:02:20,326 - INFO - banking_system - PATCH /api/v1/users/29/activate | Status: 200 | Time: 0.0024 seconds
+2026-12-22 18:02:20,326 - INFO - httpx - HTTP Request: PATCH http://testserver/api/v1/users/29/activate "HTTP/1.1 200 OK"
+2026-12-22 18:02:20,385 - INFO - banking_system - GET /api/v1/users/active | Status: 200 | Time: 0.0027 seconds
+2026-12-22 18:02:20,385 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/active "HTTP/1.1 200 OK"
+2026-12-22 18:02:20,501 - INFO - banking_system - GET /api/v1/users/deactivated | Status: 200 | Time: 0.0037 seconds
+2026-12-22 18:02:20,502 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/deactivated "HTTP/1.1 200 OK"
+2026-12-22 18:02:20,615 - INFO - banking_system - DELETE /api/v1/users/34 | Status: 200 | Time: 0.0054 seconds
+2026-12-22 18:02:20,616 - INFO - httpx - HTTP Request: DELETE http://testserver/api/v1/users/34 "HTTP/1.1 200 OK"
+2026-12-22 18:02:20,675 - INFO - banking_system - DELETE /api/v1/users/999999 | Status: 404 | Time: 0.0020 seconds
+2026-12-22 18:02:20,676 - INFO - httpx - HTTP Request: DELETE http://testserver/api/v1/users/999999 "HTTP/1.1 404 Not Found"
+2026-12-22 18:02:20,733 - INFO - banking_system - GET /api/v1/users/me | Status: 200 | Time: 0.0012 seconds
+2026-12-22 18:02:20,733 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/me "HTTP/1.1 200 OK"
+2026-12-22 18:02:20,794 - INFO - banking_system - GET /api/v1/users/admin-only | Status: 200 | Time: 0.0016 seconds
+2026-12-22 18:02:20,794 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/admin-only "HTTP/1.1 200 OK"
+2026-12-22 18:02:20,854 - INFO - banking_system - GET /api/v1/users/admin-only | Status: 403 | Time: 0.0010 seconds
+2026-12-22 18:02:20,854 - INFO - httpx - HTTP Request: GET http://testserver/api/v1/users/admin-only "HTTP/1.1 403 Forbidden"
+2026-12-22 18:02:20,966 - INFO - banking_system - POST /api/v1/users/staff | Status: 201 | Time: 0.0539 seconds
+2026-12-22 18:02:20,966 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 201 Created"
+2026-12-22 18:02:21,079 - INFO - banking_system - POST /api/v1/users/staff | Status: 409 | Time: 0.0026 seconds
+2026-12-22 18:02:21,080 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 409 Conflict"
+2026-12-22 18:02:21,149 - INFO - banking_system - POST /api/v1/users/staff | Status: 403 | Time: 0.0018 seconds
+2026-12-22 18:02:21,149 - INFO - httpx - HTTP Request: POST http://testserver/api/v1/users/staff "HTTP/1.1 403 Forbidden"
