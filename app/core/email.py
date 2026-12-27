@@ -91,9 +91,6 @@ Banking Management System
             
         logger.info("Account approval email sent successfully")
     
-
-
-        
-
-    except Exception as error:
-        logger.exception(f"Failed to send account approval email")
+    except Exception:
+        logger.exception("Failed to send account approval email")
+        raise    

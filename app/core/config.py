@@ -23,6 +23,8 @@ class Settings:
     REFRESH_TOKEN_EXPIRE_DAYS = 7
 
     REDIS_URL = os.getenv("REDIS_URL", "redis://localhost:6379/0")
+    CELERY_BROKER_URL = os.getenv("CELERY_BROKER_URL","redis://localhost:6379/1")
+    CELERY_RESULT_BACKEND = os.getenv("CELERY_RESULT_BACKEND","redis://localhost:6379/2")
 
 
     SMTP_HOST = os.getenv("SMTP_HOST")

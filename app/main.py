@@ -306,6 +306,9 @@ import time
 import logging
 
 from app.middleware.logging import logging_middleware
+
+from app.middleware.rate_limit import rate_limit_middleware
+
 from app.utils.logger import get_logger
 
 from fastapi import FastAPI
@@ -332,6 +335,7 @@ app = FastAPI(
     version="1.0.0"
 )
 app.middleware("http")(logging_middleware)
+app.middleware("http")(rate_limit_middleware)
 
 app.add_middleware(
     CORSMiddleware,

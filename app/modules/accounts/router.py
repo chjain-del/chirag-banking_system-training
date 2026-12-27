@@ -2,7 +2,7 @@
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
-from app.core.email import send_account_approved_email
+from app.modules.accounts.tasks import send_account_approved_email_task
 from app.database.connection import get_db
 from app.dependencies.auth import get_current_user
 from app.core.permissions import require_roles
@@ -109,15 +109,53 @@ def get_account(
 
 
 # 5. Admin approves account
-@router.patch(
-    "/{account_id}/approve",
-    response_model=AccountOut
-)
+# @router.patch(
+#     "/{account_id}/approve",
+#     response_model=AccountOut
+# )
+
+# @router.patch("/{account_id}/approve")
+# def approve_account(
+#     account_id: int,
+#     background_tasks: BackgroundTasks,
+#     db: Session = Depends(get_db),
+#     current_user=Depends(require_roles("admin"))
+# ):
+#     try:
+#         # Step 1: Approve account in database
+#         account = service.approve_account(db, account_id)
+
+#         # Step 2: Schedule customer email
+#         background_tasks.add_task(
+#             send_account_approved_email,
+#             account.user.email,
+#             account.account_number
+#         )
+#         logger.info(
+#             "Account approval email scheduled: %s",
+#         )
+
+#         # Step 3: Return API response
+#         return {
+#             "message": "Account approved successfully",
+#             "account": account
+#         }
+
+#     except LookupError as error:
+#         raise HTTPException(
+#             status_code=status.HTTP_404_NOT_FOUND,
+#             detail=str(error)
+#         )
+
+#     except ValueError as error:
+#         raise HTTPException(
+#             status_code=status.HTTP_400_BAD_REQUEST,
+#             detail=str(error)
+#         )
 
 @router.patch("/{account_id}/approve")
 def approve_account(
     account_id: int,
-    background_tasks: BackgroundTasks,
     db: Session = Depends(get_db),
     current_user=Depends(require_roles("admin"))
 ):
@@ -125,14 +163,14 @@ def approve_account(
         # Step 1: Approve account in database
         account = service.approve_account(db, account_id)
 
-        # Step 2: Schedule customer email
-        background_tasks.add_task(
-            send_account_approved_email,
+        # Step 2: Send task to Celery queue
+        send_account_approved_email_task.delay(
             account.user.email,
             account.account_number
         )
+
         logger.info(
-            "Account approval email scheduled: %s",
+            "Account approval email task queued: %s",
             account.id
         )
 
@@ -153,7 +191,6 @@ def approve_account(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail=str(error)
         )
-
 
 
 # 6. Admin rejects account
